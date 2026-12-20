@@ -1,0 +1,14 @@
+{
+  "name": "zakat-sunnah",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplikasi Desktop Kalkulator Zakat & Pelacak Haul Hijriyah (100% Offline)",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.1.0"
+  }
+}
